@@ -1,0 +1,7 @@
+### Práctica 6: Control automático de temperatura mediante teclado matricial y ESP32
+
+En esta práctica se desarrolló un sistema de monitoreo y control automático de temperatura utilizando un ESP32 y un sensor DS18B20, encargado de medir la temperatura del interior de un horno experimental. Mediante un teclado matricial 4x4, el usuario puede configurar los límites mínimo y máximo de temperatura, mientras que una pantalla LCD permite visualizar la temperatura actual y los valores establecidos.
+
+El sistema utiliza una lámpara para generar calor y una celda Peltier con ventilador para realizar el enfriamiento. Cuando la temperatura llega al límite mínimo, se activa la lámpara y se apaga la zona de enfriamiento. En cambio, al alcanzar el límite máximo, la lámpara se apaga y se activa la Peltier con su ventilador. Si la temperatura permanece entre ambos límites, el sistema conserva el último estado de funcionamiento.
+
+Con esta práctica se aplicaron conocimientos de programación del ESP32, lectura de sensores, control de relevadores y comunicación con dispositivos de entrada y salida, logrando implementar un sistema capaz de regular automáticamente la temperatura de acuerdo con los parámetros configurados por el usuario.
